@@ -1,11 +1,12 @@
 import e from "express";
 
+
 const app =e();
 
 app.get("/", (req,res)=>{
     res.send("this is home route ");
 } );
-app.get("/jokes",(req,res)=>{
+app.get("/api/jokes",(req,res)=>{
    const jokes = [
   {
     id: 1,
