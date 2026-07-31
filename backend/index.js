@@ -6,7 +6,7 @@ const app =e();
 app.get("/", (req,res)=>{
     res.send("this is home route ");
 } );
-app.get("/api/jokes",(req,res)=>{
+app.get("http://localhost:4000/api/jokes",(req,res)=>{
    const jokes = [
   {
     id: 1,
